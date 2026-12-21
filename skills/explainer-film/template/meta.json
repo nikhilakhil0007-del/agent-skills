@@ -1,4 +1,6 @@
-{
-  "id": "explainer-film",
-  "name": "explainer-film"
-}
+say: the spoken line in Devanagari. The voice reads this field.
+text: the on-screen caption, which can be Hinglish.
+speaker: NARR (voice only), VILL1, VILL2 or MONTU (cartoon characters).
+bg: village, shop, jungle, magic, office, mansion, dark, rain or sunset.
+Run python3 tools/explainer/build.py. This generates the voice, the caption timing and the mouth movement.
+Run npm run check -- explainer, then npm run render -- explainer. The video is saved to out/explainer.mp4
